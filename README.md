@@ -47,13 +47,6 @@ See [docs/architecture.md](docs/architecture.md) for full diagrams.
 | 18 | Demo video, LinkedIn carousel | |
 | 19 | Tear down Azure resources, final publish | |
 
-## Cost Estimate (19 days on Azure)
-
-- 2x B1s Windows VMs: ~$20
-- 1x Container Instance (n8n): ~$5
-- Storage + networking: ~$2
-- **Total: ~$27**
-
 ## Author
 
 Thinh Le
