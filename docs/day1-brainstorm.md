@@ -2,7 +2,7 @@
 
 ## Origin
 
-Senior engineer mentioned n8n during an interview. Combined with a real-world pain point: Tanium leaving behind .msi residue files that fill up endpoint disk space. The idea: automate the detection and cleanup using n8n + Terraform + Azure.
+Came across n8n while researching open-source automation tools. Combined with a real-world pain point: Tanium leaving behind .msi residue files that fill up endpoint disk space. The idea: automate the detection and cleanup using n8n + Terraform + Azure.
 
 ## The Pain Point
 
@@ -17,7 +17,7 @@ This is a repeatable, automatable problem.
 
 ## The Approach
 
-Build it in the Azure lab (19 days of free trial remaining) with simulated Tanium residue. The automation logic is identical whether files are real or simulated.
+Build it in an Azure lab with simulated Tanium residue. The automation logic is identical whether files are real or simulated.
 
 **Simulate the problem:** PowerShell script drops fake .msi files in Tanium-style paths on Azure Windows VMs.
 
